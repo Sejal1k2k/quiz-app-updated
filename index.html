@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coding Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>OOPs! Did You Know This?</h1>
+  </div>
+  <div class="main-container">
+    <div class="quiz-card">
+      <div class="quiz-header">
+        <h2>Quiz Title</h2>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-left">
+          <div id="question-box" class="question-box"></div>
+          <div id="options" class="options-list"></div>
+          <div class="navigation">
+            <button id="prev">Prev</button>
+            <button id="next">Next</button>
+          </div>
+          <div class="explanation-box">
+            <span>Explanation</span>
+            <div id="explanation"></div>
+          </div>
+        </div>
+        <div class="quiz-right">
+          <div class="question-status">
+            <div class="question-counter" id="counter"></div>
+            <div class="need-help">Need Help ?</div>
+          </div>
+          <div class="question-numbers" id="question-numbers"></div>
+        </div>
+      </div>
+      <!-- RESULT CONTAINER -->
+      <div id="result-container" class="result-container hidden">
+        <h2>Quiz Completed!</h2>
+        <p>Your Score: <span id="final-score"></span> / <span id="total-question"></span></p>
+        <button id="restart-btn">Restart Quiz</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
